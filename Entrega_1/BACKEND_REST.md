@@ -2,8 +2,8 @@
 
 ## E1- Arquitectura de la aplicación
 
-[E1- Arquitectura de la aplicación](assets/Entrega-1/E1_Arquitectura_de_la_aplicación.pdf)
+[E1- Arquitectura de la aplicación](../assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
 
 ## E1-Plan de análisis de capacidad
 
-[E1-Plan de análisis de capacidad](./assets/Entrega-1/E1_Arquitectura_de_la_aplicación.pdf)
+[E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
