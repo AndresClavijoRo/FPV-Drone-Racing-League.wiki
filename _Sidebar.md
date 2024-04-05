@@ -5,15 +5,13 @@
 ## Entrega 1
 
 * [URL Repositorio](https://github.com/AndresClavijoRo/FPV-Drone-Racing-League)
-* [BACKEND REST + PROCESAMIENTO ASÍNCRONO](Reglas_de_equipo)
-
+* [BACKEND REST + PROCESAMIENTO ASÍNCRONO](BACKEND_REST)
 
 ## Iteracion 1
 
 ## Iteracion 2
 
 ## Iteracion 3
-
 
 ## Formatos
 
