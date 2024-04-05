@@ -6,7 +6,7 @@
 
 ## E1-Plan de análisis de capacidad
 
-[E1-Plan de análisis de capacidad](../assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
-![E1-Plan de análisis de capacidad](../assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
+[E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
+![E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicación.pdf)
 
-![E1-Plan de análisis de capacidad](../assets/Entrega_1/image.png)
+![E1-Plan de análisis de capacidad](./assets/Entrega_1/image.png)
