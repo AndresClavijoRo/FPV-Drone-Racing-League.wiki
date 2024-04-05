@@ -1,6 +1,4 @@
-# Menu Principal
-
-## [Inicio](Home)
+# FPV Drone Racing League
 
 ## Entrega 1
 
