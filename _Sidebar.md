@@ -5,7 +5,8 @@
 ## Entrega 1
 
 * [URL Repositorio](https://github.com/AndresClavijoRo/FPV-Drone-Racing-League)
-* [BACKEND REST + PROCESAMIENTO ASÍNCRONO](BACKEND_REST)
+* [E1- Arquitectura de la aplicación](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
+* [E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
 
 ## Iteracion 1
 
