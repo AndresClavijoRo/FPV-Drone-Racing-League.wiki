@@ -1,7 +1,9 @@
 # Menu Principal
 
 ## [Inicio](Home)
-## [Integrantes] (Integrantes)
+## Integrantes
+
+* Integrantes
 
 ## Entrega 1
 
