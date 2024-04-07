@@ -1,6 +1,7 @@
 # Menu Principal
 
 ## [Inicio](Home)
+## [Integrantes]
 
 ## Entrega 1
 
