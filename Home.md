@@ -1,6 +1,6 @@
 # FPV Drone Racing League
 
-## Integrantes
+## Integrantes - Grupo 08
 
 |Nombre|Correo|
 |---|---|
