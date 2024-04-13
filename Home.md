@@ -12,8 +12,14 @@
 ## Entrega 1
 
 * [URL Repositorio](https://github.com/AndresClavijoRo/FPV-Drone-Racing-League)
-* [E1- Arquitectura de la aplicación](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
-* [E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
+* [E1 - Arquitectura de la aplicación](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
+* [E1 - Plan de análisis de capacidad](./assets/Entrega_1/E1_Plan_de_analisis_de_capacidad.pdf)
+* [Documentación API postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)
+* [Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EcCD3pg0jedHhmO8dErUiDcBRSAGMOVm2vW-la8qulGWpA?e=xQT64W)
 
 ### Instrucciones de despliegue
 
+Para ejecutar el programa usar
+```docker compose up```
+
+Esto expondra la aplicación en el puerto `8080`, la documentación la encuentra en [Postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)

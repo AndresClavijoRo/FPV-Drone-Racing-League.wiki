@@ -1,6 +1,7 @@
 # Menu Principal
 
 ## [Inicio](Home)
+
 ## Integrantes
 
 * [Integrantes](Integrantes)
@@ -8,8 +9,9 @@
 ## Entrega 1
 
 * [URL Repositorio](https://github.com/AndresClavijoRo/FPV-Drone-Racing-League)
-* [E1- Arquitectura de la aplicación](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
-* [E1-Plan de análisis de capacidad](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
+* [E1 - Arquitectura de la aplicación](./assets/Entrega_1/E1_Arquitectura_de_la_aplicacion.pdf)
+* [E1 - Plan de análisis de capacidad](./assets/Entrega_1/E1_Plan_de_analisis_de_capacidad.pdf)
+* [Documentación API postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)
 
 ## Iteracion 1
 
