@@ -19,8 +19,8 @@
 
 ## Entrega 2
 
-* [E2 - Arquitectura de la aplicación](./assets/E2_G8_Arquitectura_de_la_aplicacion.pdf)
-* [E2 - Análisis de capacidad](./assets/E2_G8_Analisis_de_capacidad.pdf)
+* [E2 - Arquitectura de la aplicación](./assets/Entrega_2/E2_G8_Arquitectura_de_la_aplicacion.pdf)
+* [E2 - Análisis de capacidad](./assets/Entrega_2/E2_G8_Analisis_de_capacidad.pdf)
 * [E2 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EajbROB9fqhKm2eBhkM6cHMBdUQGYN9oXVvzLJ4O1uoskg?e=0bXRJH)
 
 ## Instrucciones de despliegue
