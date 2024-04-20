@@ -17,9 +17,32 @@
 * [Documentación API postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)
 * [Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EcCD3pg0jedHhmO8dErUiDcBRSAGMOVm2vW-la8qulGWpA?e=xQT64W)
 
-### Instrucciones de despliegue
+## Entrega 2
+
+* [E2 - Arquitectura de la aplicación](./assets/E2_G8_Arquitectura_de_la_aplicacion.pdf)
+* [E2 - Análisis de capacidad](./assets/E2_G8_Analisis_de_capacidad.pdf)
+* [E2 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EajbROB9fqhKm2eBhkM6cHMBdUQGYN9oXVvzLJ4O1uoskg?e=0bXRJH)
+
+## Instrucciones de despliegue
+
+### Ejecución Entrega 01
 
 Para ejecutar el programa usar
 ```docker compose up```
 
-Esto expondra la aplicación en el puerto `8080`, la documentación la encuentra en [Postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)
+Esto expondra la aplicación en el puerto `8080`
+
+### Documentación API
+
+la documentación la encuentra en [Postman](https://documenter.getpostman.com/view/11604273/2sA3BhfvA3)
+
+### Ejecución Entrega 02
+
+Correr el servicio web
+```sudo docker compose -f docker-compose-web-server.yaml  up --build```
+
+Correr el worker
+```sudo docker compose -f worker-docker-compose.yml  up --build```
+
+Correr pruebas de esters para el wroker
+```sudo docker compose -f worker-load-tests.yml  up --build```
