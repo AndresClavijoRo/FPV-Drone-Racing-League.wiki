@@ -52,4 +52,3 @@ Correr el worker
 
 Correr pruebas de esters para el wroker
 ```sudo docker compose -f worker-load-tests.yml  up --build```
- 
