@@ -26,6 +26,12 @@
 * [E3 - Análisis de capacidad](./assets/Entrega_3/E3_G8_Analisis_de_capacidad.pdf)
 * [E3 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/ES8sJvgZu31HpHXS6v6p7AcBRtApMBKD6xKWHXtL29q7Hg?e=GGfe4e)
 
+## Entrega 4
+
+* [E4 - Arquitectura de la aplicación](./assets/Entrega_4/E4_G8_Arquitectura_de_la_aplicacion.pdf)
+* [E4 - Análisis de capacidad](./assets/Entrega_4/E4_G8_Analisis_de_capacidad.pdf)
+* [E4 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EQ3dJE-CGw9JgK6tjua7sn8Bkdd6xBpfWmNSgtAPKPui1w?e=cWOJHq)
+
 ## Formatos
 
 * [F01 Listado Historias de Usuario](f01)
