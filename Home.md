@@ -35,6 +35,12 @@
 * [E4 - Análisis de capacidad](./assets/Entrega_4/E4_G8_Analisis_de_capacidad.pdf)
 * [E4 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EQ3dJE-CGw9JgK6tjua7sn8Bkdd6xBpfWmNSgtAPKPui1w?e=cWOJHq)
 
+## Entrega 5
+
+* [E5 - Arquitectura de la aplicación](./assets/Entrega_5/E5_G8_Arquitectura_de_la_aplicacion.pdf)
+* [E5 - Análisis de capacidad](./assets/Entrega_5/E5_G8_Analisis_de_capacidad.pdf)
+* [E5 - Video Sustentación](https://uniandes.sharepoint.com/:v:/s/Desarrollodesoftwareenlanube362/EdAT6qYnfjpLr3wsEqyKkXIBXPb14Y1hN38mmjZoGKgg7A?e=LfzKMk)
+
 ## Instrucciones de despliegue
 
 ### Ejecución Entrega 01
